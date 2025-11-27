@@ -1,0 +1,13 @@
+{
+    "customerId": "customer123",
+    "merchantId": "merchant456",
+    "amount": 150.00,
+    "paymentMethod": "CREDIT_CARD",
+    "description": "Purchase of product XYZ",
+    "creditCardData": {
+      "cardNumber": "4111111111111111",
+      "cardHolderName": "John Doe",
+      "expiryDate": "12/25",
+      "cvv": "123"
+    }
+}

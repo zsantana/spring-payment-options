@@ -1,0 +1,23 @@
+{
+  "customerId": "string",
+  "merchantId": "string",
+  "amount": 0.01,
+  "paymentMethod": "CREDIT_CARD",
+  "description": "string",
+  "creditCardData": {
+    "cardNumber": "5833506577440222",
+    "cardHolderName": "string",
+    "expiryDate": "80/80",
+    "cvv": "4372",
+    "installments": 1
+  },
+  "pixData": {
+    "pixKey": "string",
+    "pixKeyType": "string"
+  },
+  "boletoData": {
+    "payerName": "string",
+    "payerDocument": "string",
+    "dueDate": "2025-11-27"
+  }
+}

@@ -1,0 +1,11 @@
+{
+    "customerId": "customer123",
+    "merchantId": "merchant456",
+    "amount": 99.90,
+    "paymentMethod": "PIX",
+    "description": "Payment via PIX",
+    "pixData": {
+      "pixKey": "customer@email.com",
+      "pixKeyType": "EMAIL"
+    }
+}
